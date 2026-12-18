@@ -1,5 +1,8 @@
 # @rotomeca/document-utils
 
+<div align="center">
+<img height="90" alt="rotomeca-lib-ts" src="https://raw.githubusercontent.com/rotomeca-libs/projects-pictures/494cadd82673710c227e454c08cabc41d089e0f8/rotomeca-lib-ts.svg" />
+
 [![CI](https://github.com/rotomeca-libs/document-utils-node/actions/workflows/ci.yml/badge.svg)](https://github.com/rotomeca-libs/document-utils-node/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@rotomeca/document-utils)](https://www.npmjs.com/package/@rotomeca/document-utils)
 [![Types TypeScript](https://img.shields.io/npm/types/@rotomeca/document-utils)](https://www.typescriptlang.org/)
@@ -7,6 +10,8 @@
 [![Licence: MPL-2.0](https://img.shields.io/badge/licence-MPL--2.0-blue)](./LICENSE)
 
 Wrapper TypeScript de l'API `Document` du navigateur pour les applications Rotomeca : métadonnées, cookies, chargement de scripts et feuilles de style dynamiques, derrière un point d'accès unique.
+
+</div>
 
 ## Installation
 
