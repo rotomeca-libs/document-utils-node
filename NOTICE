@@ -1,0 +1,15 @@
+@rotomeca/document-utils
+Copyright (c) 2026 Rotomeca
+
+SPDX-License-Identifier: MPL-2.0
+Licensed under the Mozilla Public License 2.0 (voir le fichier LICENSE).
+
+Périmètre
+---------
+La licence s'applique au code source propre à ce projet.
+Les modifications apportées aux fichiers de ce projet restent soumises à la MPL-2.0 ;
+les logiciels qui utilisent cette bibliothèque comme dépendance peuvent être
+distribués sous la licence de leur choix.
+
+Les dépendances tierces (installées via npm, pnpm, etc., et le dossier node_modules)
+restent soumises à leurs licences respectives.

@@ -1,3 +1,7 @@
+/* This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at https://mozilla.org/MPL/2.0/. */
+
 /**
  *  Classe pour gérer les métadonnées du document HTML (titre, balises meta).
  */
@@ -21,7 +25,7 @@ export default class RotomecaMeta {
    * @param content Contenu de la balise meta description
    */
   setDescription(content: string): this {
-    return this.#updateMeta('name', 'description', content);
+    return this.#_updateMeta('name', 'description', content);
   }
 
   /**
@@ -30,7 +34,7 @@ export default class RotomecaMeta {
    * @param content Valeur de la propriété
    */
   setOgTag(property: string, content: string): this {
-    return this.#updateMeta('property', `og:${property}`, content);
+    return this.#_updateMeta('property', `og:${property}`, content);
   }
 
   /**
@@ -40,7 +44,7 @@ export default class RotomecaMeta {
    * @param content Contenu de la balise meta
    * @private
    */
-  #updateMeta(
+  #_updateMeta(
     attrKey: 'name' | 'property',
     attrValue: string,
     content: string,
