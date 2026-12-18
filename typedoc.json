@@ -1,0 +1,10 @@
+{
+	"$schema": "https://typedoc.org/schema.json",
+	"entryPoints": ["index.ts"],
+	"tsconfig": "tsconfig.json",
+	"out": "docs",
+	"name": "@rotomeca/document-utils",
+	"readme": "README.md",
+	"githubPages": true,
+	"exclude": ["tests/**"]
+}
