@@ -3,6 +3,7 @@
 [![CI](https://github.com/rotomeca-libs/document-utils-node/actions/workflows/ci.yml/badge.svg)](https://github.com/rotomeca-libs/document-utils-node/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@rotomeca/document-utils)](https://www.npmjs.com/package/@rotomeca/document-utils)
 [![Types TypeScript](https://img.shields.io/npm/types/@rotomeca/document-utils)](https://www.typescriptlang.org/)
+[![Documentation](https://img.shields.io/badge/docs-typedoc-blue)](https://rotomeca-libs.github.io/document-utils-node/)
 [![Licence: MPL-2.0](https://img.shields.io/badge/licence-MPL--2.0-blue)](./LICENSE)
 
 Wrapper TypeScript de l'API `Document` du navigateur pour les applications Rotomeca : métadonnées, cookies, chargement de scripts et feuilles de style dynamiques, derrière un point d'accès unique.
@@ -110,6 +111,7 @@ Le rendu est regroupé via `requestAnimationFrame` et injecté dans une `CSSStyl
 ```bash
 pnpm install
 pnpm build   # génère dist/esm et dist/cjs
+pnpm docs    # génère la documentation dans docs/
 ```
 
 ## Licence
