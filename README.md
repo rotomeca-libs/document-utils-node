@@ -2,12 +2,11 @@
 
 [![CI](https://github.com/rotomeca-libs/document-utils-node/actions/workflows/ci.yml/badge.svg)](https://github.com/rotomeca-libs/document-utils-node/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@rotomeca/document-utils)](https://www.npmjs.com/package/@rotomeca/document-utils)
-[![Téléchargements npm](https://img.shields.io/npm/dm/@rotomeca/document-utils)](https://www.npmjs.com/package/@rotomeca/document-utils)
-[![Taille minzip](https://img.shields.io/bundlephobia/minzip/@rotomeca/document-utils)](https://bundlephobia.com/package/@rotomeca/document-utils)
 [![Types TypeScript](https://img.shields.io/npm/types/@rotomeca/document-utils)](https://www.typescriptlang.org/)
 [![Node](https://img.shields.io/badge/node-%3E%3D20-brightgreen)](https://nodejs.org/)
 [![Licence: MPL-2.0](https://img.shields.io/badge/licence-MPL--2.0-blue)](./LICENSE)
 [![Tests : Vitest](https://img.shields.io/badge/tests-vitest-6E9F18)](https://vitest.dev/)
+[![Taille minzip](https://img.shields.io/bundlephobia/minzip/@rotomeca/document-utils)](https://bundlephobia.com/package/@rotomeca/document-utils)
 [![pnpm](https://img.shields.io/badge/pnpm-F69220)](https://pnpm.io/)
 
 Wrapper TypeScript de l'API `Document` du navigateur pour les applications Rotomeca : métadonnées, cookies, chargement de scripts et feuilles de style dynamiques, derrière un point d'accès unique.
