@@ -1,5 +1,6 @@
 # @rotomeca/document-utils
 
+[![CI](https://github.com/rotomeca-libs/document-utils-node/actions/workflows/ci.yml/badge.svg)](https://github.com/rotomeca-libs/document-utils-node/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@rotomeca/document-utils)](https://www.npmjs.com/package/@rotomeca/document-utils)
 [![Licence: MPL-2.0](https://img.shields.io/badge/licence-MPL--2.0-blue)](./LICENSE)
 

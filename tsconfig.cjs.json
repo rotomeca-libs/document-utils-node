@@ -6,4 +6,5 @@
     "declaration": true, // génère les .d.ts côté CJS aussi
     "declarationMap": true,
   },
+  "exclude": ["node_modules", "dist", "tests", "vitest.config.ts"],
 }
