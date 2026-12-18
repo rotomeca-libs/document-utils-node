@@ -111,7 +111,7 @@ Le rendu est regroupé via `requestAnimationFrame` et injecté dans une `CSSStyl
 ```bash
 pnpm install
 pnpm build   # génère dist/esm et dist/cjs
-pnpm docs    # génère la documentation dans docs/
+pnpm run docs # génère la documentation dans docs/
 ```
 
 ## Licence
