@@ -21,7 +21,7 @@ export default class RotomecaMeta {
    * @param content Contenu de la balise meta description
    */
   setDescription(content: string): this {
-    return this.#updateMeta('name', 'description', content);
+    return this.#_updateMeta('name', 'description', content);
   }
 
   /**
@@ -30,7 +30,7 @@ export default class RotomecaMeta {
    * @param content Valeur de la propriété
    */
   setOgTag(property: string, content: string): this {
-    return this.#updateMeta('property', `og:${property}`, content);
+    return this.#_updateMeta('property', `og:${property}`, content);
   }
 
   /**
@@ -40,7 +40,7 @@ export default class RotomecaMeta {
    * @param content Contenu de la balise meta
    * @private
    */
-  #updateMeta(
+  #_updateMeta(
     attrKey: 'name' | 'property',
     attrValue: string,
     content: string,
